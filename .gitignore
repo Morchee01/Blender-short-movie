@@ -1,0 +1,70 @@
+
+# ===================================
+# Blender
+# ===================================
+
+# Automatic backups
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+
+# Blender temporary files
+*.tmp
+*.log
+
+# ===================================
+# Render output and caches
+# ===================================
+
+/temp_renders/
+/cache/
+/.blender_cache/
+__pycache__/
+
+# ===================================
+# Operating system (Linux)
+# ===================================
+
+*~
+.Trash-*
+.directory
+.nfs*
+
+# ===================================
+# Operating system (Windows)
+# ===================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===================================
+# Operating system (macOS)
+# ===================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===================================
+# IDEs and editors
+# ===================================
+
+.vscode/
+.idea/
+
+# ===================================
+# Python
+# ===================================
+
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===================================
+# Temporary exports
+# ===================================
+
+/temp/
+/tmp/
